@@ -31,8 +31,8 @@
                     <label for="dog-img" class="create-label">画像</label>
                     <div class="img-area">
                         <div class="preview-container" style="margin-bottom: 10px;">
-                            <img id="preview" src="{{ $dog->dog_img ? asset($dog->dog_img) : '' }}" 
-                                alt="" style="max-width: 200px; display: {{ $dog->dog_img ? 'block' : 'none' }};">
+                            <img id="preview" src="{{ $dog->dog_img ? $dog->getDogImageUrl() : '' }}" 
+                                alt="" style="max-width: 200px; display: {{ $dog->getDogImageUrl() ? 'block' : 'none' }};">
                         </div>
 
                         <input id="dog-img" type="file" class="create-file" name="dogImg" accept="image/*" onchange="previewImage(this)">
