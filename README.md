@@ -34,4 +34,5 @@ TOP画面
 <img width="450" alt="article" src="https://github.com/user-attachments/assets/9aa96506-5014-4745-8aae-3c7e859954ac" />
 
 記事編集画面  
-<img width="450" alt="edit" src="https://github.com/user-attachments/assets/a4d30a26-bd4a-4de3-8860-14d986540217" />
+<img width="450" alt="edit" src="https://github.com/user-attachments/assets/937c8d31-c2d3-41cb-9d93-f152749278f3" />
+
